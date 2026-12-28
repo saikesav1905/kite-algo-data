@@ -1,0 +1,2 @@
+date,time,contract,stock,side,status,stars,best,prime,prime_n,prio,tier,accuracy,level,prev_r1,high10,day_high,trigger,plan_limit,close,age,ext,rel,touch,rvol,upshare,vtrend,book_ratio,day_vol,flow
+2026-12-28,10:40:23,INDHOTEL26DEC900CE,INDHOTEL,CE,READY,5,True,True,4,1,1,100.0,4.38,6.53,1.75,6.65,6.65,7.15,5.95,1,35.74,P1: no R2 between today R1 4.38 and prev R1 6.53,Touches R1 only (best),6.12,0.74,4.42,2.91,1671000.0,3
