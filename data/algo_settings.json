@@ -26,7 +26,7 @@
   "MA2": 13,
   "MA3": 21,
   "MA4": 37,
-  "MAX_PRIO": 3,
+  "MAX_PRIO": 2,
   "ONE_PER_STOCK": true,
   "R12_PENALTY_ON": true,
   "R12_TIER_PENALTY": 1,
