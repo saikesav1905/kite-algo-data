@@ -57,3 +57,5 @@ date,time,contract,stock,side,status,stars,best,prime,prime_n,prio,tier,accuracy
 2026-12-29,10:34:07,ICICIGI27JAN1700CE,ICICIGI,CE,READY,4,False,False,3,1,1,92.5,38.43,39.12,35.0,43.05,43.05,45.05,40.4,1,5.12,P1: no R2 between today R1 38.43 and prev R1 39.12,Touches R1 only (best),1.0,0.31,0.61,1.61,32550.0,1
 2026-12-29,10:36:06,ICICIGI27JAN1700CE,ICICIGI,CE,READY,4,False,False,3,1,1,85.7,38.43,39.12,35.0,43.05,43.05,45.05,40.4,2,5.12,P1: no R2 between today R1 38.43 and prev R1 39.12,Touches R1 only (best),1.2,0.29,0.35,1.61,32900.0,1
 2026-12-29,10:39:10,ICICIGI27JAN1700CE,ICICIGI,CE,READY,4,False,False,3,1,1,85.7,38.43,39.12,35.0,43.05,43.05,45.05,40.4,2,5.12,P1: no R2 between today R1 38.43 and prev R1 39.12,Touches R1 only (best),1.2,0.29,0.35,1.61,33950.0,1
+2026-12-29,10:51:14,OIL27JAN430CE,OIL,CE,READY,4,False,True,4,2,2,97.2,7.42,6.5,6.25,7.7,7.7,8.2,7.6,0,2.47,P2: today R1 above prev R1 & R2,Touches R1 only (best),1.0,0.67,0.27,1.55,61600.0,2
+2026-12-29,10:51:14,BIOCON27JAN445CE,BIOCON,CE,READY,3,False,False,3,2,2,91.0,8.93,6.9,8.4,9.2,9.2,9.7,9.1,0,1.87,P2: today R1 above prev R1 & R2,Touches R1 only (best),2.0,0.78,,1.49,102500.0,3
