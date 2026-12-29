@@ -71,3 +71,4 @@ date,time,contract,stock,side,status,stars,best,prime,prime_n,prio,tier,accuracy
 2026-12-29,11:05:22,OIL27JAN440CE,OIL,CE,READY,4,False,True,5,2,2,98.4,4.43,4.0,4.3,4.95,4.95,5.45,4.75,2,7.14,P2: today R1 above prev R1 & R2,Touches R1 only (best),6.67,0.67,11.0,1.58,58800.0,3
 2026-12-29,11:08:21,BIOCON27JAN445CE,BIOCON,CE,READY,3,False,False,3,2,2,86.3,8.93,6.9,8.4,9.2,9.2,9.7,9.15,3,2.43,P2: today R1 above prev R1 & R2,Touches R1 only (best),4.67,0.67,1.33,1.41,132500.0,3
 2026-12-29,11:11:20,BIOCON27JAN445CE,BIOCON,CE,READY,3,False,False,3,2,2,86.3,8.93,6.9,8.4,9.2,9.2,9.7,9.15,3,2.43,P2: today R1 above prev R1 & R2,Touches R1 only (best),4.67,0.67,1.33,1.4,132500.0,3
+2026-12-29,11:22:05,SUNPHARMA27JAN2180CE,SUNPHARMA,CE,READY,5,True,True,5,1,1,100.0,46.57,47.8,48.9,51.2,51.2,55.2,48.15,2,3.4,P1: no R2 between today R1 46.57 and prev R1 47.80,Touches R1 only (best),19.5,0.62,2.57,0.97,825300.0,2
