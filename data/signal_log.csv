@@ -155,3 +155,4 @@ date,time,contract,stock,side,status,stars,best,prime,prime_n,prio,tier,accuracy
 2026-12-30,14:10:20,TCS27JAN2540CE,TCS,CE,READY,5,True,True,4,1,1,100.0,60.17,61.8,70.05,70.05,70.05,74.05,60.95,1,1.3,P1: no R2 between today R1 60.17 and prev R1 61.80,Touches R1 only (best),3.25,0.42,1.24,0.94,253250.0,1
 2026-12-30,14:13:46,TCS27JAN2540CE,TCS,CE,READY,5,True,True,4,1,1,100.0,60.17,61.8,70.05,70.05,70.05,74.05,62.4,2,3.71,P1: no R2 between today R1 60.17 and prev R1 61.80,Touches R1 only (best),3.25,0.42,1.48,0.94,258500.0,1
 2026-12-30,14:17:16,TCS27JAN2540CE,TCS,CE,READY,5,True,True,4,1,1,100.0,60.17,61.8,70.05,70.05,70.05,74.05,62.4,2,3.71,P1: no R2 between today R1 60.17 and prev R1 61.80,Touches R1 only (best),3.25,0.42,1.48,0.92,260250.0,1
+2026-12-30,14:20:46,TCS27JAN2540CE,TCS,CE,READY,5,True,True,4,1,1,100.0,60.17,61.8,70.05,70.05,70.05,74.05,61.05,3,1.47,P1: no R2 between today R1 60.17 and prev R1 61.80,Touches R1 only (best),7.12,0.4,1.6,0.9,261000.0,1
