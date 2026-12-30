@@ -79,7 +79,7 @@
   "MAX_PREMIUM": 500.0,
   "MAX_SPREAD_PCT": 8.0,
   "ROLL_DAYS": 1,
-  "EXIT_ON_MA": true,
+  "EXIT_ON_MA": false,
   "EXIT_MA": 13,
   "EXIT_MA_TYPE": "Same as entry",
   "EXIT_CONDITION": "Close below MA",
